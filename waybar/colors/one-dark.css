@@ -1,0 +1,42 @@
+/* Backgrounds */
+@define-color bg0 #030303;
+@define-color bg1 #21252b;
+@define-color bg2 #1e222a;
+@define-color bg3 #3e4451;
+
+/* Foreground */
+@define-color fg  #abb2bf;
+@define-color fg_dim #9da5b4;
+
+/* Greys */
+@define-color grey0 #5c6370;
+@define-color grey1 #4b5263;
+@define-color grey2 #3b4048;
+
+/* Reds / Oranges */
+@define-color red    #e06c75;
+@define-color orange #d19a66;
+
+/* Yellows */
+@define-color yellow #e5c07b;
+
+/* Greens */
+@define-color green  #98c379;
+
+/* Cyans */
+@define-color cyan   #56b6c2;
+
+/* Blues */
+@define-color blue   #61afef;
+
+/* Purples */
+@define-color purple #c678dd;
+
+@define-color white #FFFFFF;
+
+@define-color whitegray #E3E3E3;
+
+/* Accents */
+@define-color accent @blue;
+@define-color warning @orange;
+@define-color critical @red;
